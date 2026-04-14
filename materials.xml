@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="uh3" depletable="true" temperature="773">
+    <density value="10.3" units="g/cm3"/>
+    <nuclide name="U234" ao="0.00045233054969570684"/>
+    <nuclide name="U235" ao="0.05060678291113408"/>
+    <nuclide name="U238" ao="0.9487090831661895"/>
+    <nuclide name="U236" ao="0.0002318033729806761"/>
+    <nuclide name="H1" ao="2.99953278"/>
+    <nuclide name="H2" ao="0.00046721999999999996"/>
+  </material>
+  <material id="2" name="He" temperature="523">
+    <density value="0.000178" units="g/cm3"/>
+    <nuclide name="He3" ao="2e-06"/>
+    <nuclide name="He4" ao="0.999998"/>
+  </material>
+  <material id="3" name="ss304" temperature="523">
+    <density value="8.0" units="g/cm3"/>
+    <nuclide name="C0" wo="0.0007"/>
+    <nuclide name="Cr50" wo="0.007512635920892964"/>
+    <nuclide name="Cr52" wo="0.15065885223242262"/>
+    <nuclide name="Cr53" wo="0.01741245627361533"/>
+    <nuclide name="Cr54" wo="0.0044160555730691055"/>
+    <nuclide name="Mn55" wo="0.02"/>
+    <nuclide name="Si28" wo="0.009187351728283676"/>
+    <nuclide name="Si29" wo="0.0004831750292786396"/>
+    <nuclide name="Si30" wo="0.00032947324243768423"/>
+    <nuclide name="P31" wo="0.00045"/>
+    <nuclide name="S32" wo="0.00014215291621241376"/>
+    <nuclide name="S33" wo="1.154822906631053e-06"/>
+    <nuclide name="S34" wo="6.667728601314034e-06"/>
+    <nuclide name="S36" wo="2.4532279641130547e-08"/>
+    <nuclide name="Ni58" wo="0.0671977052965899"/>
+    <nuclide name="Ni60" wo="0.026775962899229563"/>
+    <nuclide name="Ni61" wo="0.0011833590852967102"/>
+    <nuclide name="Ni62" wo="0.0038348223034871697"/>
+    <nuclide name="Ni64" wo="0.00100815041539667"/>
+    <nuclide name="N14" wo="0.0009960772133092955"/>
+    <nuclide name="N15" wo="3.922786690704343e-06"/>
+    <nuclide name="Fe54" wo="0.03882450389755505"/>
+    <nuclide name="Fe56" wo="0.632006813417051"/>
+    <nuclide name="Fe57" wo="0.014856854956240475"/>
+    <nuclide name="Fe58" wo="0.0020118277291535165"/>
+  </material>
+  <material id="4" name="air" temperature="523">
+    <density value="0.997" units="g/cm3"/>
+    <nuclide name="H1" ao="2.0"/>
+    <nuclide name="O16" ao="1.0"/>
+    <sab name="c_H_in_H2O"/>
+  </material>
+  <material id="5" name="b4c" temperature="523">
+    <density value="2.5" units="g/cm3"/>
+    <nuclide name="B10" ao="0.7928"/>
+    <nuclide name="B11" ao="3.2072"/>
+    <nuclide name="C0" ao="1.0"/>
+  </material>
+  <material id="6" name="he" temperature="523">
+    <density value="0.001633" units="g/cm3"/>
+    <nuclide name="Ar36" ao="0.003336"/>
+    <nuclide name="Ar38" ao="0.000629"/>
+    <nuclide name="Ar40" ao="0.996035"/>
+  </material>
+</materials>
